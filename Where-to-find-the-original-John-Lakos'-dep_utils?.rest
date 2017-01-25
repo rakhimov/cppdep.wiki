@@ -1,0 +1,5 @@
+#. The last known location of John Lakos' ``dep_utils`` source code:
+   http://www-numi.fnal.gov/computing/d120/releases/R2.2/Dependency/
+
+#. Experimental packaging of ``dep_utils`` source code:
+   https://sourceforge.net/projects/introspector/files/lsc-large-scale-c/first-release/
