@@ -1,0 +1,3 @@
+#. `Nmdepend <http://sourceforge.net/projects/nmdepend/>`_,
+   a lightweight 'link-time' dependency analyzer for C++
+   using object files and libraries instead of source-code as input.
