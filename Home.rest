@@ -1,0 +1,43 @@
+Requirements
+============
+
+#. `Graphviz <http://www.graphviz.org/>`_
+#. (Optional) `xdot <https://github.com/jrfonseca/xdot.py>`_
+
+
+Graph View
+==========
+
+To view the generated graph dot files without converting to other formats.
+
+.. code-block:: bash
+
+    $ xdot graph.dot
+
+
+Graph to Image Conversion
+=========================
+
+Here's how to convert a Graphviz dot file to PDF format.
+
+.. code-block:: bash
+
+    $ dot -Tpdf graph1.dot -o graph1.pdf
+
+Apply ``-O`` flag to automatically generate output file names from the input file names.
+
+.. code-block:: bash
+
+    $ dot -T pdf graph1.dot -O  # The output file is graph1.dot.pdf
+
+To run ``dot`` on files in directories and sub-directories recursively.
+
+.. code-block:: bash
+
+    $ find -type f -name "*.dot" directory_path | xargs dot -Tpdf -O
+
+To create output file names without ``.dot`` in the name.
+
+.. code-block:: bash
+
+    $ find -type f -name "*.dot" directory_path -exec sh -c 'dot -Tpdf "${0}" -o "${0%.*}.pdf"' {} \;
