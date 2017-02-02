@@ -1,0 +1,4 @@
+#. `Large-Scale C++ Software Design <https://www.amazon.com/Large-Scale-Software-Design-John-Lakos/dp/0201633620>`_
+#. `BDE Physical Code Organization <https://github.com/bloomberg/bde/wiki/physical-code-organization>`_
+#. `LSCSD Lecture Notes <https://people.mpi-inf.mpg.de/~kettner/courses/lib_design_03/notes/large.html>`_
+#. `Why cycles explode complexity <http://structure101.com/blog/2014/03/why-cyclic-dependencies-explode-complexity/>`_
