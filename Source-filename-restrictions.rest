@@ -1,0 +1,5 @@
+The project source filenames are expected to follow common practices:
+
+- Alpha-numeric characters with ``_`` or ``-`` separators are allowed.
+- Only single ``.`` signifies the extension, i.e., ``.`` as a separator is unacceptable.
+- Special and white-space characters are forbidden.
