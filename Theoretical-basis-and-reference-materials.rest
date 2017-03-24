@@ -2,3 +2,4 @@
 #. `BDE Physical Code Organization <https://github.com/bloomberg/bde/wiki/physical-code-organization>`_
 #. `LSCSD Lecture Notes <https://people.mpi-inf.mpg.de/~kettner/courses/lib_design_03/notes/large.html>`_
 #. `Why cycles explode complexity <http://structure101.com/blog/2014/03/why-cyclic-dependencies-explode-complexity/>`_
+#. `Include Wrangler Blog <http://www.lukedodd.com/introducing-include-wrangler-it-could-help-speed-up-your-cc-builds/>`_
