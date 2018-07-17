@@ -34,7 +34,7 @@ To run ``dot`` on files in directories and sub-directories recursively.
 
 .. code-block:: bash
 
-    $ find -type f -name "*.dot" directory_path | xargs dot -Tpdf -O
+    $ find directory_path -type f -name "*.dot" | xargs dot -Tpdf -O
 
 To create output file names without ``.dot`` in the name.
 
