@@ -40,4 +40,4 @@ To create output file names without ``.dot`` in the name.
 
 .. code-block:: bash
 
-    $ find -type f -name "*.dot" directory_path -exec sh -c 'dot -Tpdf "${0}" -o "${0%.*}.pdf"' {} \;
+    $ find directory_path -type f -name "*.dot" -exec sh -c 'dot -Tpdf "${0}" -o "${0%.*}.pdf"' {} \;
